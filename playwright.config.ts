@@ -17,7 +17,7 @@ export default defineConfig({
 
   reporter: [['list', { printSteps: true }],  ['ortoni-report', reportConfig]],
   fullyParallel: true,
-  workers: 15,
+  workers: 3,
   use: {
     baseURL: process.env.APP_URL,
     video: 'on',
