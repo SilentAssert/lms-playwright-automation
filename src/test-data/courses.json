@@ -1,0 +1,21 @@
+{
+  "enrolledCourse": {
+    "slug": "curso-basico-cypress",
+    "title": "Curso Básico de Cypress",
+    "lessons": {
+      "firstCommand": "primer-comando-de-cypress-estructura-de-pruebas",
+      "accessibility": "pruebas-automatizadas-de-accesibilidad-con-cypress-wickally"
+    },
+    "outlineLessonLinkText": "¿Que es Cypress"
+  },
+  "e2eEnrollmentCourse": {
+    "slug": "libreras-en-javascript-para-tester"
+  },
+  "nonEnrolledCourse": {
+    "slug": "automatizacion-pruebas-web-playwright",
+    "lessons": {
+      "sampleLesson": "instalacin-y-exploracin-en-playwright",
+      "finalExam": "examen-final-playwright"
+    }
+  }
+}
