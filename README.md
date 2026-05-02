@@ -124,7 +124,7 @@ npx playwright test
 View report:
 
 ```
-npx playwright show-report
+npx ortoni-report show-report
 ```
 
 ## Environment Variables
