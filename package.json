@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "open:codegen": "npx playwright codegen --load-storage=config/student.auth.json  https://staging.testertestarudo.com/es"
+    "open:codegen": "node scripts/open-codegen.js"
   },
   "repository": {
     "type": "git",
